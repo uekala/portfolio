@@ -11,7 +11,10 @@ Persönliches Portfolio, gebaut mit [Astro](https://astro.build).
 - [Kassensturz](https://github.com/uekala/kassensturz) — Lokales Haushaltsbuch
 - [Automationscheck](https://github.com/uekala/automationscheck)
 - [HA Grok Update Check](https://github.com/uekala/ha-grok-update-check)
-- [Exitcheck](https://github.com/uekala/exitcheck)
+- [Exitcheck](https://github.com/seidenbit/exitcheck)
+- [Jobradar](https://github.com/uekala/jobradar) — Stellen-Radar mit Bewertung und Bewerbungsverfolgung
+- [Schichtwerk](https://github.com/uekala/schichtwerk) — Android-App für den FlashForge Creator 5 Pro
+- [Kehraus](https://github.com/uekala/kehraus) — Aufräum-App für Android
 
 ## Entwicklung
 

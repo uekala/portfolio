@@ -1,5 +1,5 @@
 // Projekte für beide Sprachfassungen. Bilder liegen in public/img (aus den READMEs, mit Beispieldaten).
-const gh = (repo) => `https://github.com/uekala/${repo}`;
+const gh = (repo, owner = 'uekala') => `https://github.com/${owner}/${repo}`;
 const addonRepo = (repo) =>
   `https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=${encodeURIComponent(gh(repo))}`;
 
@@ -70,15 +70,46 @@ export const projects = [
   },
   {
     id: 'exitcheck',
+    owner: 'seidenbit',
     name: 'Exitcheck',
     tags: ['JavaScript', 'Browser', 'VMware'],
     desc: {
       en: 'Evaluate a VMware exit (RVTools export) against Proxmox VE and Hyper-V — right in the browser, nothing is uploaded.',
       de: 'Den Umstieg weg von VMware (RVTools-Export) gegen Proxmox VE und Hyper-V prüfen – direkt im Browser, nichts wird hochgeladen.',
     },
-    links: [{ kind: 'try', href: 'https://uekala.github.io/exitcheck/' }],
+    links: [{ kind: 'try', href: 'https://seidenbit.github.io/exitcheck/' }],
   },
-].map((p) => ({ ...p, url: gh(p.id), image: `img/${p.id}.webp` }));
+  {
+    id: 'jobradar',
+    name: 'Jobradar',
+    tags: ['Python', 'Docker', 'Home Assistant'],
+    desc: {
+      en: 'Personal job radar: searches German public job boards every day, scores each posting against your profile and keeps track of your applications — self-hosted.',
+      de: 'Persönlicher Stellen-Radar: sucht täglich bei Arbeitsagentur, Karriere.NRW und service.bund.de, bewertet jede Stelle nach deinem Profil und behält deine Bewerbungen im Blick – selbst gehostet.',
+    },
+    links: [{ kind: 'install', href: `${gh('jobradar')}#readme` }],
+  },
+  {
+    id: 'schichtwerk',
+    name: 'Schichtwerk',
+    tags: ['Kotlin', 'Android', 'Home Assistant', 'FlashForge'],
+    desc: {
+      en: 'Android app for the FlashForge Creator 5 Pro via Home Assistant: progress, camera, controls, filament and print history.',
+      de: 'Android-App für den FlashForge Creator 5 Pro über Home Assistant: Fortschritt, Kamera, Steuerung, Material und Druckverlauf.',
+    },
+    links: [{ kind: 'download', href: `${gh('schichtwerk')}/releases/latest` }],
+  },
+  {
+    id: 'kehraus',
+    name: 'Kehraus',
+    tags: ['Kotlin', 'Android'],
+    desc: {
+      en: 'Android app that tidies up your own phone: rules find what could go, nothing is deleted on its own, and everything passes through its own recycle bin first. No internet access.',
+      de: 'Android-App, die das eigene Handy aufräumt: Regeln finden, was weg könnte, nichts wird von selbst gelöscht, und alles geht erst in einen eigenen Papierkorb. Ohne Internetzugang.',
+    },
+    links: [{ kind: 'download', href: `${gh('kehraus')}/releases/latest` }],
+  },
+].map((p) => ({ ...p, url: gh(p.id, p.owner), image: `img/${p.id}.webp` }));
 
 export const text = {
   en: {
