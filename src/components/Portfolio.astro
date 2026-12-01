@@ -73,12 +73,13 @@ const linkKinds = ['try', 'install', 'download'];
     <main>
       <h2 id="projects">{t.projects}</h2>
       <ul class="projects" aria-labelledby="projects">
-        {projects.map((p) => {
+        {projects.map((p, index) => {
           const links = linkKinds.flatMap((kind) => p.links.filter((l) => l.kind === kind));
           return (
             <li class="project">
               <a class="shot" href={p.url} tabindex="-1" aria-hidden="true">
-                <img src={`${base}${p.image}`} alt="" width="960" height="600" loading="lazy" decoding="async" />
+                {/* Das erste Bild ist beim Aufruf sichtbar: sofort laden, die übrigen erst beim Scrollen. */}
+                <img src={`${base}${p.image}`} alt="" width="960" height="600" loading={index === 0 ? 'eager' : 'lazy'} fetchpriority={index === 0 ? 'high' : 'auto'} decoding="async" />
               </a>
               <h3><a href={p.url}>{p.name}</a></h3>
               <p>{p.desc[lang]}</p>
