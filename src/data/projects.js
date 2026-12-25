@@ -90,16 +90,6 @@ export const projects = [
     links: [{ kind: 'install', href: `${gh('jobradar')}#readme` }],
   },
   {
-    id: 'schichtwerk',
-    name: 'Schichtwerk',
-    tags: ['Kotlin', 'Android', 'Home Assistant', 'FlashForge'],
-    desc: {
-      en: 'Android app for the FlashForge Creator 5 Pro via Home Assistant: progress, camera, controls, filament and print history.',
-      de: 'Android-App für den FlashForge Creator 5 Pro über Home Assistant: Fortschritt, Kamera, Steuerung, Material und Druckverlauf.',
-    },
-    links: [{ kind: 'download', href: `${gh('schichtwerk')}/releases/latest` }],
-  },
-  {
     id: 'kehraus',
     name: 'Kehraus',
     tags: ['Kotlin', 'Android'],
